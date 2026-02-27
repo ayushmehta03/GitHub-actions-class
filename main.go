@@ -3,7 +3,7 @@ package main
 import (
 	"fmt"
 	"log"
-	"testhai/controller"
+	"example.com/githubactions/controller"
 
 	"github.com/gin-gonic/gin"
 )
@@ -27,4 +27,3 @@ func main(){
 
 }
 
-// Change made by Ashish Oliver Samuel
